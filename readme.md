@@ -1,5 +1,7 @@
 # PixelIcns
 
+![logo.png](./icons/png/logo.png)
+
 PixelIcns is a web tool with pixelated icons.
 
 ## Ones of our icons
