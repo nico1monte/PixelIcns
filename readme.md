@@ -22,7 +22,7 @@ You can visit [This MarkDown document](./examplemd.md) for view an example
 ## How I import PixelIcns in my HTML page?
 
 > [!NOTE] 
-> Recommended to use a dark screen in your HTML
+> Recommended to use a dark background in your HTML
 
 > [!NOTE]
 > The icons have enabled to size, e.t.c.
